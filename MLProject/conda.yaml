@@ -1,0 +1,11 @@
+name: breast_cancer_ci
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - mlflow==3.14.0
+      - scikit-learn==1.7.1
+      - pandas==2.3.3
+      - numpy==1.26.4
